@@ -1,0 +1,7 @@
+# Default: local Keycloak (docker compose). Override in other envs or use profile.
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8180/realms/demo
